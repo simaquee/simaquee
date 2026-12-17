@@ -38,8 +38,4 @@ Trabalho com **tecnologia** construindo sistemas internos, integrações e autom
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=simaquee&layout=compact&hide_border=true&bg_color=0b1631&title_color=6f95ff&text_color=eef2fb&locale=pt-br" alt="Linguagens" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=simaquee&bg_color=0b1631&color=eef2fb&line=3d6df2&point=f5c41b&area=true&area_color=3d6df2&hide_border=true" width="100%" alt="Gráfico de atividade" />
-</div>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3d6df2,100:0b1631&height=100&section=footer" width="100%" />
